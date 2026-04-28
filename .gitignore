@@ -1,0 +1,11 @@
+# PowerShell state files
+adapters.json
+tshark_interfaces.txt
+
+# Captures
+*.pcap
+*.pcapng
+
+# Temporary files
+temp/
+noc_capture.pcap
